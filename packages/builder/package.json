@@ -1,6 +1,6 @@
 {
   "name": "ngx-electronify",
-  "version": "19.1.0",
+  "version": "22.0.0",
   "description": "Angular CLI builder that runs your application in the desktop using Electron",
   "keywords": [
     "angular",
@@ -16,18 +16,18 @@
     "save": "devDependencies"
   },
   "dependencies": {
-    "electron": "^37.3.1",
+    "electron": "^45.8.2",
     "electron-devtools-installer": "^4.0.0"
   },
   "devDependencies": {
-    "@angular-devkit/architect": "^0.2001.6",
-    "@angular-devkit/core": "^20.1.6",
-    "@angular-devkit/schematics": "^20.1.6",
-    "@schematics/angular": "^20.1.6",
-    "@types/node": "^20.17.19",
+    "@angular-devkit/architect": "^0.2203.2",
+    "@angular-devkit/core": "^22.3.2",
+    "@angular-devkit/schematics": "^22.3.2",
+    "@schematics/angular": "^22.3.2",
+    "@types/node": "^26.6.12",
     "@types/jasmine": "~5.1.0",
     "jasmine": "^5.0.0",
-    "typescript": "~5.8.2"
+    "typescript": "^6.0.3"
   },
   "scripts": {
     "serve": "tsc -w -p tsconfig.json",

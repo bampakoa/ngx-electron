@@ -1,7 +1,4 @@
 export interface ElectronAPI {
-  platform: string;
-  arch: string;
-  desktopCapturer: Electron.DesktopCapturer;
   ipcRenderer: Electron.IpcRenderer;
   webFrame: Electron.WebFrame;
   crashReporter: Electron.CrashReporter;

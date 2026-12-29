@@ -19,34 +19,6 @@ export class ElectronService {
     return !!this._electron;
   }
 
-  get isMacOS(): boolean {
-    return this._electron?.platform === 'darwin';
-  }
-
-  get isWindows(): boolean {
-    return this._electron?.platform.includes('win');
-  }
-
-  get isLinux(): boolean {
-    return this._electron?.platform === 'linux';
-  }
-
-  get isX86(): boolean {
-    return this._electron?.arch === 'ia32';
-  }
-
-  get isX64(): boolean {
-    return this._electron?.arch === 'x64';
-  }
-
-  get isArm(): boolean {
-    return this._electron?.arch === 'arm';
-  }
-
-  get desktopCapturer(): Electron.DesktopCapturer {
-    return this._electron?.desktopCapturer;
-  }
-
   get ipcRenderer(): Electron.IpcRenderer {
     return this._electron?.ipcRenderer;
   }

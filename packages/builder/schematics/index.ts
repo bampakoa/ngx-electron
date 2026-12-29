@@ -11,7 +11,8 @@ interface NgAddOptions extends Schema {
 }
 
 export const ngAdd =
-  (options: NgAddOptions) => async (tree: Tree, _context: SchematicContext) => {
+  (options: NgAddOptions): ((tree: Tree, _context: SchematicContext) => Promise<Tree>) =>
+  async (tree: Tree, _context: SchematicContext): Promise<Tree> => {
     const workspace = await readWorkspace(tree);
     const project = workspace.projects.get(options.project);
 
