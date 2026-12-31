@@ -9,7 +9,6 @@
 
 ## Release Notes
 - Combine changes for `ngx-electronyzer` and `ngx-electronify` into a **single** GitHub release note.
-- Include **only user-facing changes** (version upgrades, breaking changes, and migration notes). Omit internal changes such as `tsconfig` adjustments, TypeScript upgrades, `@types/node` bumps, or dev-only dependency updates.
 
 ## Angular CLI
 - Use the globally installed Angular CLI (`ng`) directly instead of `npx ng` or `npx @angular/cli@latest`.
